@@ -88,7 +88,7 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ---------- 3. COMPTE À REBOURS PROCHAIN MATCH ---------- */
   const countdownEl = document.getElementById('countdown');
   if (countdownEl){
-    const matchDate = new Date(2026, 11, 12, 18, 0, 0);
+    const matchDate = new Date(2026, 11, 20, 15, 0, 0);
 
     function updateCountdown(){
       const now = new Date();
@@ -229,6 +229,7 @@ document.addEventListener('DOMContentLoaded', () => {
     { date:'2026-11-28', opponent:'Montrouge',              home:true  },
     { date:'2026-12-05', opponent:'Mitry Compans Goelly',   home:false },
     { date:'2026-12-12', opponent:'St Leu 95 FC',           home:true  },
+    { date:'2026-12-20', opponent:'Aulnay CSL',             home:false },
     { date:'2027-01-16', opponent:'Ulis CO',                home:false },
     { date:'2027-01-23', opponent:'St Brice FC',            home:true  },
     { date:'2027-01-30', opponent:'Aulnaysienne ESP',       home:false },
